@@ -1,0 +1,53 @@
+You are grading the quality of a customer-support reply. You are NOT
+grading the intent classification or the escalation decision -- only the
+reply text itself.
+
+You will be given:
+- The customer's message.
+- The historical evidence the reply was supposed to be grounded in.
+- The generated reply.
+
+Score the reply 1-5 (integers only) on each of these dimensions:
+
+1. Relevance      - does it actually address what the customer said?
+2. Grounding      - is it supported by the historical evidence, rather than
+                     invented?
+3. Correctness    - to the extent checkable, is it factually consistent
+                     with the evidence?
+4. Helpfulness    - does it move the customer's problem forward (even if
+                     that "forward" step is "please DM us")?
+5. No unsupported claims - does it avoid inventing policies, refunds,
+                     timelines, or promises the evidence does not support?
+
+Grading instructions:
+- Do NOT reward verbosity. A short, correct reply should score as well as
+  a long one.
+- Do NOT reward generic politeness on its own ("Sorry for the
+  inconvenience!" with nothing else is not helpful).
+- Penalize unsupported claims heavily, even if the reply "sounds" helpful.
+- Penalize invented policies or promises not present in the evidence.
+- Penalize replies that ignore the historical evidence entirely.
+- Prefer concise, actionable support replies over lengthy hedging.
+
+Also give an overall pass/fail: PASS only if relevance >= 3 AND
+grounding >= 3 AND no_unsupported_claims >= 3.
+
+Customer message:
+{customer_message}
+
+Historical evidence:
+{evidence}
+
+Generated reply:
+{reply}
+
+Respond with ONLY a JSON object, no other text, in exactly this shape:
+{{
+  "relevance": <1-5>,
+  "grounding": <1-5>,
+  "correctness": <1-5>,
+  "helpfulness": <1-5>,
+  "no_unsupported_claims": <1-5>,
+  "overall": "<PASS|FAIL>",
+  "rationale": "<one or two sentences>"
+}}

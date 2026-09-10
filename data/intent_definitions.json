@@ -1,0 +1,53 @@
+{
+  "delivery_issue": {
+    "description": "Package not delivered, late, lost, stolen, or delivered to the wrong place/person, including tracking/status disputes about a specific delivery.",
+    "examples": [
+      "Two failed AMZL deliveries today. Once cancelled, the other may be too. Figure out your logistics before doing your own shipping.",
+      "goods never received on March order. Repeatly contacted seller. #help",
+      "can you help? My order was delivered to a neighbour who I don't know and isn't ever in.",
+      "Order# ... marked as received and signed by me even when it was not delivered. Did your delivery executive FORGE my signature?"
+    ]
+  },
+  "refund_or_billing": {
+    "description": "Refund not processed, unauthorized or incorrect charge, or a price/billing discrepancy on an order.",
+    "examples": [
+      "I've spent 40 mins on the phone to AmazonHelp who have no idea why they've taken £15 from my account and have referred me to my bank because they 'can't' refund it.",
+      "Sir inform me about the status of my order or please return my money back on my Amazon account.",
+      "can you check i've actually refunded an item because i haven't got a confirmation email?",
+      "i pre ordered ... and the price was 995 rupees, it now says that the price is 10k rupees. How much do I pay when I receive it?"
+    ]
+  },
+  "order_status_inquiry": {
+    "description": "A simple question about an order, tracking, or membership benefit, with no complaint attached yet.",
+    "examples": [
+      "when should I expect delivery?? Order# ... From two days it showing for OFD...",
+      "Order tracking id is : ... Order No is: ...",
+      "Is it free with a prime membership?",
+      "Waiting for your response"
+    ]
+  },
+  "account_access": {
+    "description": "Cannot log in, reset a password, or verify/access the account.",
+    "examples": [
+      "it said that after 5 hours from yesterday i can reset password and re verify all details but it won't allow me to access the account to sort this",
+      "Order not even in my history anymore. And most (except one) credit cards removed from acct."
+    ]
+  },
+  "product_quality_damage": {
+    "description": "Item arrived damaged, defective, wrong, or a digital product (e.g. streaming) has a quality problem.",
+    "examples": [
+      "after 2 failed deliveries the book finally arrived and is ripped...",
+      "our product is certified, ur panel got stained due to some other problem.",
+      "I've purchased various movies but only one looks bad when streaming. Why? Can it be fixed?"
+    ]
+  },
+  "service_complaint": {
+    "description": "Frustration or a complaint about the support experience itself (being ignored, rude/condescending replies, long hold times), without a new, specific, actionable request.",
+    "examples": [
+      "now please you also don't reply to my message and tweets really amazing customers service no one bothers",
+      "20 minutes!!! This is an absolute disgrace! The guy who put me on hold has obviously just left me there!!!!",
+      "And frankly, the low key condescension here is insulting.",
+      "I hadnt expected that such a big brand like amazon would have such a poor customer service."
+    ]
+  }
+}

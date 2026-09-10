@@ -1,0 +1,18 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Real dataset goes here locally; never commit it (large + Kaggle ToS)
+data/raw/*.csv
+
+# Generated artifacts -- regenerate with prepare_data.py / train.py / evaluate.py
+data/processed/
+models/
+results/
+data/golden/golden_candidates.csv
+
+.DS_Store
