@@ -30,7 +30,10 @@ that would overwrite it with a fresh, unreviewed heuristic draft.
 
 ## Data provenance (read this before citing any number)
 
-- **Dataset:** real Kaggle `twcs.csv`, subsampled to 200,000 rows (seed 42).
+- **Dataset:** real Kaggle `twcs.csv`, subsampled to 200,000 rows (seed 42). Source:
+  [Customer Support on Twitter](https://www.kaggle.com/datasets/thoughtvector/customer-support-on-twitter)
+  by Stuart Axelbrooke (Thought Vector), CC BY-NC-SA 4.0. The committed excerpts carry the same
+  license; see [data/README.md](data/README.md#source-and-license).
 - **Brand:** AmazonHelp, auto-selected by support-tweet volume.
 - **Golden set (220 examples):** hand-reviewed in two passes:
   1. `scripts/review_golden_set.py` -- every message read and

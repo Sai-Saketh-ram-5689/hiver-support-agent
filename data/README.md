@@ -1,8 +1,7 @@
 # data/
 
-- `raw/twcs.csv` -- the real Kaggle dataset (not committed to git; too
-  large and against Kaggle ToS to redistribute). Present in this working
-  copy. Get your own via `kagglehub` or the Kaggle web UI (see root
+- `raw/twcs.csv` -- the real Kaggle dataset (not committed to git; about
+  500 MB). Present in this working copy. Get your own via `kagglehub` or the Kaggle web UI (see root
   README).
 - `sample/twcs_sample.csv` -- a small real 93-row public mirror of the
   dataset's schema, used automatically only when `raw/twcs.csv` is absent
@@ -23,3 +22,16 @@
 - `golden/human_audit_template.csv` -- template for the judge/human
   agreement audit (220 rows); fill in once you have an LLM API key and a
   human reviewer.
+
+## Source and license
+
+The tweets come from [Customer Support on Twitter](https://www.kaggle.com/datasets/thoughtvector/customer-support-on-twitter)
+by Stuart Axelbrooke (Thought Vector), published on Kaggle under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+`sample/twcs_sample.csv` and the message text in `golden/golden_set.csv` and
+`golden/human_audit_template.csv` are excerpts of that dataset (the golden-set
+labels are added by hand). They are shared under the same license:
+attribution required, non-commercial use only, and adaptations must use the
+same license. That license covers these data files only, not the code in this
+repository.
